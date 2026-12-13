@@ -1,11 +1,11 @@
 from fastapi import FastAPI
+from dotenv import load_dotenv
+load_dotenv('.env')
 
+from routes import base
 app=FastAPI()
 
 
-@app.get('/welcome')
-def welcome():
-    return {'message':'hello world'}
-
+app.include_router(base.base_router)
 
 # uvicorn main:app --reload --host 0.0.0 --port 8000
