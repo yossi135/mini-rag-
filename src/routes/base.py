@@ -1,12 +1,17 @@
-from fastapi import FastAPI, APIRouter
+from fastapi import FastAPI, APIRouter,Depends
 import os
+from helpers.config import get_settings,Settings
 
 base_router=APIRouter(prefix='/youssef/ahmed/1414')
 
 
 @base_router.get('/')
-async def welcome():
-    app_name=os.getenv('APP_NAME')
-    app_version=os.getenv('APP_VERSION')
+async def welcome(settings:Settings =Depends(get_settings)):
+    app_name=settings.APP_NAME
+    app_version=settings.APP_VERSION
     return {'message':'Hello from the base router!','app_name':app_name,'app_version':app_version}
+
+
+
+
 

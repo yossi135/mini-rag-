@@ -1,0 +1,15 @@
+### mvc -->  model view controller 
+- controller --> logic of the application
+- model --> data from database 
+- view  --> display things to the users 
+
+
+### helpers folder
+- helpers folder is used to store helper functions that can be used across the application.
+- store all general functions that can be used in multiple places in the application. 
+
+
+### Enumeration folder (enums)
+- enums folder is used to store enumeration information that can be used across the application.
+
+

@@ -3,9 +3,10 @@ from dotenv import load_dotenv
 load_dotenv('.env')
 
 from routes import base
+from routes import data 
 app=FastAPI()
 
 
 app.include_router(base.base_router)
-
+app.include_router(data.data_router)
 # uvicorn main:app --reload --host 0.0.0 --port 8000
