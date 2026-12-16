@@ -1,6 +1,11 @@
 fastapi==0.165.2
 uvicorn[standard]==0.55.0
-python-multipart==0.0.34
-python-dotenv==1.2.4
+python_multipart==0.0.34
+python_dotenv==1.2.4
 pydantic-settings==2.16.4
 aiofiles==25.1.0
+pydantic==2.14.4
+langchain==1.7.0
+pymupdf==2.2
+langchain_community==0.4.2
+langchain_text_splitters==1.2.0
